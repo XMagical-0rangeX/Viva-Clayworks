@@ -1,0 +1,39 @@
+
+header {
+    background-image: url(images/header_background.svg);
+}
+
+footer{
+    background-image: url(images/footer_background.svg);
+}
+
+h1 {
+    font-size: 40px;
+    font-weight: bold;
+    color: #FFFFFF;
+    font-family: "Inria Serif", sans-serif;
+}
+
+h2 {
+    font-size: 24px;
+    font-weight: bold;
+    color: #000000;
+    font-family: "Inria Serif", sans-serif;
+}
+
+h3 {
+    font-size: 19px;
+    font-family: "Inria Serif",sans-serif;
+}
+
+p {
+    font-size: 15px;
+    font-family: "Inria Serif", sans-serif;
+}
+.subtext {
+    font-size: 8px;
+}
+
+.image-full-width {
+    width: 100%;
+}

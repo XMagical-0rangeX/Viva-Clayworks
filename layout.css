@@ -1,0 +1,39 @@
+.grid-container {
+    display: grid;
+}
+
+.grid-row {
+    grid-template-rows: 1fr 1fr;
+    align-items: start;
+    text-align: left;
+}
+
+.grid-col {
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+    text-align: left;
+}
+.grid-col2 {
+    grid-template-columns: 1fr 2fr;
+    align-items: start;
+    text-align: left;
+}
+
+
+.container {
+    display: block;
+    width: 88%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.container-full {
+    width: 100%;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    align-content: stretch;
+    margin: 0px -20px;
+}
